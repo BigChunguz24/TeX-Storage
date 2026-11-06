@@ -1,0 +1,32 @@
+\begin{center}
+	\begin{tikzpicture}[xscale=0.9, yscale=0.9]
+		% Rectangle
+		\draw[line] (1, 2) -- (1, 4);
+		\draw[line] (1, 4) -- (7, 4);
+		\draw[line] (7, 4) -- (7, 2);
+		\draw[line] (7, 2) -- (1, 2);
+		
+		% Ceiling
+		\draw[line] (4, 4) -- (4, 5);
+		\draw[line] (2, 5) -- (6, 5);
+		
+		\foreach \x in {2, 2.25,...,6}
+		\draw[line] (\x, 5) -- ++(0.25, 0.25);
+		
+		% Radiation Spot
+		\draw[line, fill=black] (6, 3) circle (4pt)
+		node[above, yshift=2pt] {spot};
+		
+		% Distances
+		\node[point] at (4, 3) {};
+		
+		\draw[line, dashed] (4, 3) -- (6, 3);
+		\draw[line, dashed] (4, 3) -- (4, 2.5);
+		\draw[line, dashed] (6, 3) -- (6, 2.5);
+		\draw[line, {Stealth}-{Stealth}] (4, 2.5) -- (6, 2.5)
+		node[midway, below] {$d$};
+
+		\draw[line, {Stealth}-{Stealth}] (1, 1.75) -- (7, 1.75)
+		node[midway, below] {$l$};
+	\end{tikzpicture}
+\end{center}

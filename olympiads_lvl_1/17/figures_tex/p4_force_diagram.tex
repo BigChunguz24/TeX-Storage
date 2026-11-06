@@ -28,7 +28,6 @@
 		
 		% Triangle
 		\draw[line] (3, 6) -- (6, 10);
-		\draw[line, dashed] (3, 6) -- (3, 10);
 		\draw[line, dashed] (3, 10) -- (6, 10);
 		\draw[line, dashed] (5.25, 9) -- (3, 9);
 		
@@ -44,9 +43,9 @@
 		\node[above] at (5.2, 9) {$S$};
 		
 		% Brackets and dimensions
-		\draw[bracket] (3, 6) -- (3, 7.5)
+		\draw[line, {Stealth}-{Stealth}] (3, 6.05) -- (3, 7.45)
 		node[midway, left=5pt] {$x$};
-		\draw[bracket] (3, 7.5) -- (3, 10)
+		\draw[line, {Stealth}-{Stealth}] (3, 7.55) -- (3, 9.95)
 		node[midway, left=5pt] {$y$};
 		\draw[line, Stealth-Stealth] (3.5, 7.55) -- (3.5, 8.95)
 		node[midway, right] {$c$};

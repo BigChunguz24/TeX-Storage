@@ -1,13 +1,13 @@
 \newpage
-\vspace*{-5em}
+\vspace*{-6em}
 \enlargethispage{\baselineskip}
 \newcommand{\tg}{\operatorname{tg}}
 \newcommand{\arctg}{\operatorname{arctg}}
 \section*{\centering Appendix}
-\section*{\centering Useful Mathematical Formulae and Physical Constants}
+\section*{\centering Useful Mathematical Formulae}
 \emph{\underline{Important}}: Infinite series that are marked with $(*)$ are only valid under the condition that $|x| < 1$.
 
-\begin{minipage}[t]{0.5\textwidth}
+\begin{minipage}[t]{0.4975\textwidth}
 	\vspace{0pt}
 	\begin{tcolorbox}[title=\textbf{Taylor Expansions}]
 		\vspace{-10pt}
@@ -54,30 +54,37 @@
 		
 	\end{tcolorbox}
 \end{minipage}
-\begin{minipage}[t]{0.5\textwidth}
+\begin{minipage}[t]{0.4975\textwidth}
 	\vspace{0pt}
 	\begin{tcolorbox}[title=\textbf{Inverse Hyperbolic Functions}]
 		\vspace{-10pt}
 		\begin{align*}
 			& \text{arsinh}(x) = \ln(x + \sqrt{x^2 + 1})
+			&& (x \in \mathbb{R})
 			\\[3.0375pt]
 			& \text{arcosh}(x) = \ln(x + \sqrt{x^2 - 1})
+			\quad
+			&& (x \geq 1)
 			\\[3.0375pt]
 			& \text{artgh}(x) = \frac{1}{2} \ln
 			\left(
 			\frac{1+x}{1-x}
 			\right)
+			&& (|x| < 1)
 			\\[3.0375pt]
 			& \text{arctgh}(x) = \frac{1}{2} \ln
 			\left(
 			\frac{x+1}{x-1}
 			\right)
+			&& (|x| > 1)
 		\end{align*}
 		
 	\end{tcolorbox}
 	\begin{tcolorbox}[title=\textbf{Indefinite Integrals}]
 		\vspace{-10pt}
-		\begin{align*}
+		\[
+		\hspace{-6pt}
+		\begin{aligned}
 			& \int (1-x^2)^{-\frac{3}{2}} dx = \frac{x}{\sqrt{1-x^2}} + C
 			\\[3.0375pt]
 			& \int (1+x^2)^{-\frac{3}{2}} dx = \frac{x}{\sqrt{1 + x^2}} + C
@@ -89,77 +96,458 @@
 			& \int (1-x^2)^{+\frac{1}{2}} dx = \frac{\arcsin(x) + x \sqrt{1-x^2}}{2} + C
 			\\[3.0375pt]
 			& \int (1+x^2)^{+\frac{1}{2}} dx = \frac{\text{arsinh}(x) + x \sqrt{1 + x^2}}{2} + C
-		\end{align*}
-		
+		\end{aligned}
+		\]
 	\end{tcolorbox}
 \end{minipage}
 
+\begin{minipage}[t]{0.4975\textwidth}
+	\vspace{0pt}
+	\begin{tcolorbox}[title=\textbf{Sum-to-Product Identities}]
+		\vspace{-10pt}
+		\[
+		\hspace{-6pt}
+		\begin{aligned}
+			&
+			\sin(x) + \sin(y)
+			=
+			2
+			\sin
+			\left(
+			\frac{x+y}{2}
+			\right)
+			\cos
+			\left(
+			\frac{x-y}{2}
+			\right)
+			\\[1.7584pt]
+			&
+			\sin(x) - \sin(y)
+			=
+			2
+			\cos
+			\left(
+			\frac{x+y}{2}
+			\right)
+			\sin
+			\left(
+			\frac{x-y}{2}
+			\right)
+			\\[1.7584pt]
+			&
+			\cos(x) + \cos(y)
+			=
+			2
+			\cos
+			\left(
+			\frac{x+y}{2}
+			\right)
+			\cos
+			\left(
+			\frac{x-y}{2}
+			\right)
+			\\[1.7584pt]
+			&
+			\cos(x) - \cos(y)
+			=
+			2
+			\sin
+			\left(
+			\frac{x+y}{2}
+			\right)
+			\sin
+			\left(
+			\frac{y-x}{2}
+			\right)
+		\end{aligned}
+		\]
+	\end{tcolorbox}
+\end{minipage}
+\begin{minipage}[t]{0.4975\textwidth}
+	\vspace{0pt}
+	\begin{tcolorbox}[title=\textbf{Product-to-Sum Identities}]
+		\vspace{-10pt}
+		\begin{align*}
+			&
+			\sin(x)
+			\sin(y)
+			=
+			\frac{1}{2}
+			\left(
+			\cos(x-y)
+			-
+			\cos(x+y)
+			\right)
+			\\[7pt]
+			&
+			\sin(x)
+			\cos(y)
+			=
+			\frac{1}{2}
+			\left(
+			\sin(x+y)
+			+
+			\sin(x-y)
+			\right)
+			\\[7pt]
+			&
+			\cos(x)
+			\sin(y)
+			=
+			\frac{1}{2}
+			\left(
+			\sin(x+y) - \sin(x-y)
+			\right)
+			\\[7pt]
+			&
+			\cos(x)
+			\cos(y)
+			=
+			\frac{1}{2}
+			\left(
+			\cos(x-y)
+			+
+			\cos(x+y)
+			\right)
+		\end{align*}
+	\end{tcolorbox}
+\end{minipage}
+
+\newpage
+\section*{\centering Appendix}
+\section*{\centering Useful Physical Data}
 \begin{minipage}{\textwidth}
 	\begin{tcolorbox}[title=\textbf{Useful Physical Constants}]
 		\vspace{-5pt}
 		\begin{center}
 			\begin{tabular}{|l|c|c|c|}
 				\hline
-				\textbf{Constant} & \textbf{Symbol} & \textbf{Value} & \textbf{Measuring Units} 
+				\textbf{Constant} 
+				& 
+				\textbf{Symbol} 
+				& 
+				\textbf{Value} 
+				& 
+				\textbf{Measuring Units} 
 				\\
 				\hline
-				Light speed in vacuum & $c$ & $3{,}000 \times 10^8$ & $\mathrm{m/s}$
+				Speed of light in vacuum
+				& 
+				$c$ 
+				& 
+				$2{,}998 \times 10^8$ 
+				& 
+				$\mathrm{m/s}$
 				\rule{0pt}{10pt}
 				\\[1pt]
 				\hline
-				Rest mass of electron & $m_e$ & $9{,}109 \times 10^{-31}$ & $\mathrm{kg}$
+				Unified atomic mass unit
+				&
+				$u$
+				&
+				$1{,}661 \times 10^{-27}$
+				&
+				$\mathrm{kg}$
 				\rule{0pt}{10pt}
 				\\[1pt]
 				\hline
-				Rest mass of proton & $m_p$ & $1{,}673 \times 10^{-27}$ & $\mathrm{kg}$
+				Rest mass of electron 
+				& 
+				$m_e$ 
+				& 
+				$9{,}109 \times 10^{-31}$ 
+				& 
+				$\mathrm{kg}$
 				\rule{0pt}{10pt}
 				\\[1pt]
 				\hline
-				Rest mass of neutron & $m_n$ & $1{,}675 \times 10^{-27}$ & $\mathrm{kg}$
+				Rest mass of proton 
+				& 
+				$m_p$ 
+				& 
+				$1{,}673 \times 10^{-27}$ 
+				& 
+				$\mathrm{kg}$
 				\rule{0pt}{10pt}
 				\\[1pt]
 				\hline
-				Rest mass of muon & $m_{\mu}$ & $1{,}884 \times 10^{-28}$ & $\mathrm{kg}$
+				Rest mass of neutron 
+				& 
+				$m_n$ 
+				& 
+				$1{,}675 \times 10^{-27}$ 
+				& 
+				$\mathrm{kg}$
 				\rule{0pt}{10pt}
 				\\[1pt]
 				\hline
-				Rest mass of tau-lepton & $m_{\tau}$ & $3{,}168 \times 10^{-27}$ & $\mathrm{kg}$
+				Rest mass of muon 
+				& 
+				$m_{\mu}$ 
+				& 
+				$1{,}884 \times 10^{-28}$ 
+				& 
+				$\mathrm{kg}$
 				\rule{0pt}{10pt}
 				\\[1pt]
 				\hline
-				Elementary charge & $e$ & $1{,}602 \times 10^{-19}$ & $\mathrm{C}$
+				Rest mass of tau-lepton 
+				& 
+				$m_{\tau}$ 
+				& 
+				$3{,}168 \times 10^{-27}$ 
+				& 
+				$\mathrm{kg}$
 				\rule{0pt}{10pt}
 				\\[1pt]
 				\hline
-				Planck's constant & $h$ & $6{,}626 \times 10^{-34}$ & $\mathrm{Js}$
+				Elementary charge 
+				& 
+				$e$ 
+				& 
+				$1{,}602 \times 10^{-19}$ 
+				& 
+				$\mathrm{C}$
 				\rule{0pt}{10pt}
 				\\[1pt]
 				\hline
-				Boltzmann's constant & $k$ & $1{,}381 \times 10^{-23}$ & $\mathrm{J/K}$
+				Planck's constant 
+				& 
+				$h$ 
+				& 
+				$6{,}626 \times 10^{-34}$ 
+				& 
+				$\mathrm{Js}$
 				\rule{0pt}{10pt}
 				\\[1pt]
 				\hline
-				Gravitational constant & $\gamma$ & $6{,}673 \times 10^{-11}$ & $\mathrm{Nm^2/kg^2}$ 
+				Boltzmann's constant 
+				& 
+				$k_B$ 
+				& 
+				$1{,}381 \times 10^{-23}$ 
+				& 
+				$\mathrm{J/K}$
 				\rule{0pt}{10pt}
 				\\[1pt]
 				\hline
-				Dielectric permittivity of vacuum & $\varepsilon_0$ & $8{,}854 \times 10^{-12}$ & $\mathrm{F/m}$
+				Gravitational constant 
+				& 
+				$\gamma$ 
+				& 
+				$6{,}674 \times 10^{-11}$ 
+				& 
+				$\mathrm{Nm^2/kg^2}$ 
 				\rule{0pt}{10pt}
 				\\[1pt]
 				\hline
-				Avogadro's number & $N_A$ & $6{,}022 \times 10^{23}$ & $\mathrm{mol^{-1}}$
+				Dielectric permittivity of vacuum 
+				& 
+				$\varepsilon_0$ 
+				& 
+				$8{,}854 \times 10^{-12}$ 
+				& 
+				$\mathrm{F/m}$
 				\rule{0pt}{10pt}
 				\\[1pt]
 				\hline
-				Rydberg's constant & $R_{\infty}$ & $1{,}097 \times 10^7$ & $\mathrm{m^{-1}}$
+				Avogadro constant 
+				& 
+				$N_A$ 
+				& 
+				$6{,}022 \times 10^{23}$ 
+				& 
+				$\mathrm{mol^{-1}}$
 				\rule{0pt}{10pt}
 				\\[1pt]
 				\hline
-				Magnetic permeability of vacuum & $\mu_0$ & $4\pi \times 10^{-7}$ & $\mathrm{H/m}$
+				Rydberg's constant 
+				& 
+				$R_{\infty}$ 
+				& 
+				$1{,}097 \times 10^7$ 
+				& 
+				$\mathrm{m^{-1}}$
 				\rule{0pt}{10pt}
 				\\[1pt]
 				\hline
-				Universal gas constant & $R$ & $8{,}314$ & $\mathrm{J / (mol \cdot K)}$
+				Stefan-Boltzmann constant 
+				& 
+				$\sigma$ 
+				& 
+				$5{,}670 \times 10^{-8}$ 
+				& 
+				$\mathrm{W/(m^2 \cdot K^4)}$
+				\rule{0pt}{10pt}
+				\\[1pt]
+				\hline
+				Wien's displacement constant 
+				& 
+				$b$ 
+				& 
+				$2{,}898 \times 10^{-3}$ 
+				& 
+				$\mathrm{m \cdot K}$
+				\rule{0pt}{10pt}
+				\\[1pt]
+				\hline
+				Magnetic permeability of vacuum 
+				& 
+				$\mu_0$ 
+				& 
+				$4\pi \times 10^{-7}$ 
+				& 
+				$\mathrm{H/m}$
+				\rule{0pt}{10pt}
+				\\[1pt]
+				\hline
+				Universal gas constant 
+				& 
+				$R$ 
+				& 
+				$8{,}314$ 
+				& 
+				$\mathrm{J / (mol \cdot K)}$
+				\rule{0pt}{10pt}
+				\\[1pt]
+				\hline
+			\end{tabular}
+		\end{center}
+	\end{tcolorbox}
+\end{minipage}
+
+\begin{minipage}{\textwidth}
+	\begin{tcolorbox}[title=\textbf{Useful Astronomical Constants}]
+		\vspace{-5pt}
+		\begin{center}
+			\begin{tabular}{|l|c|c|c|}
+				\hline
+				\textbf{Constant} 
+				& 
+				\textbf{Symbol} 
+				& 
+				\textbf{Value} 
+				& 
+				\textbf{Measuring Units} 
+				\\
+				\hline
+				Parsec
+				&
+				$\mathrm{pc}$
+				&
+				$3{,}086 \times 10^{16}$
+				&
+				$\mathrm{m}$
+				\rule{0pt}{10pt}
+				\\[1pt]
+				\hline
+				Astronomical Unit
+				&
+				$\mathrm{AU}$
+				&
+				$1{,}496 \times 10^{11}$
+				&
+				$\mathrm{m}$
+				\rule{0pt}{10pt}
+				\\[1pt]
+				\hline
+				Solar luminosity
+				&
+				$L_{\odot}$
+				& 
+				$3{,}828 \times 10^{26}$
+				&
+				$\mathrm{J/s}$
+				\rule{0pt}{10pt}
+				\\[1pt]
+				\hline
+				Mass of the Sun
+				&
+				$M_{\odot}$
+				&
+				$1{,}988 \times 10^{30}$
+				&
+				$\mathrm{kg}$
+				\rule{0pt}{10pt}
+				\\[1pt]
+				\hline
+				Mass of the Earth
+				&
+				$M_{\oplus}$
+				&
+				$5{,}972 \times 10^{24}$
+				&
+				$\mathrm{kg}$
+				\rule{0pt}{10pt}
+				\\[1pt]
+				\hline
+				Mass of the Moon
+				&
+				$M_m$
+				&
+				$7{,}346 \times 10^{22}$
+				&
+				$\mathrm{kg}$
+				\rule{0pt}{10pt}
+				\\[1pt]
+				\hline
+				Equatorial radius of the Sun 
+				& 
+				$R_{\odot}$ 
+				& 
+				$6{,}957 \times 10^8$ 
+				& 
+				$\mathrm{m}$
+				\rule{0pt}{10pt}
+				\\[1pt]
+				\hline
+				Equatorial radius of the Earth
+				&
+				$R_{\oplus}$
+				&
+				$6{,}378 \times 10^6$
+				&
+				$\mathrm{m}$
+				\rule{0pt}{10pt}
+				\\[1pt]
+				\hline
+				Equatorial radius of the Moon
+				&
+				$R_m$
+				&
+				$1{,}738 \times 10^6$
+				&
+				$\mathrm{m}$
+				\rule{0pt}{10pt}
+				\\[1pt]
+				\hline
+				Earth-Moon mean distance
+				&
+				$d_{EM}$
+				&
+				$3{,}844 \times 10^8$
+				&
+				$\mathrm{m}$
+				\rule{0pt}{10pt}
+				\\[1pt]
+				\hline
+				Earth-Sun mean distance ($1\,\mathrm{AU}$)
+				&
+				$d_{ES}$
+				&
+				$1{,}496 \times 10^{11}$
+				&
+				$\mathrm{m}$
+				\rule{0pt}{10pt}
+				\\[1pt]
+				\hline
+				Solar constant (at $1\,\mathrm{AU}$)
+				&
+				$S_\odot$
+				&
+				$1361$
+				&
+				$\mathrm{W/m^2}$
 				\rule{0pt}{10pt}
 				\\[1pt]
 				\hline

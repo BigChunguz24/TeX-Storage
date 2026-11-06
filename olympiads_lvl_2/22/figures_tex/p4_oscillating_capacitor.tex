@@ -23,15 +23,10 @@
 		\end{scope}
 		
 		% Hatching on the RHS
-		\draw [line]    (325,150) -- (325,250) ;
-		\begin{scope}
-			\clip (325,150) rectangle (335,250);
-			
-			\foreach \x in {225,233,...,334} {
-				\draw[line width=0.75pt]
-				(\x,150) -- ++(100,100);
-			}
-		\end{scope}
+		\draw[line]    (325,150) -- (325,250);
+		
+		\foreach \y in {150, 160,...,250}
+		\draw[line] (325, \y) -- ++(7, 7);
 		
 		% Spring
 		\draw[spring] (160, 200) -- (325, 200);

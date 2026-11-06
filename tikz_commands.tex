@@ -1,6 +1,57 @@
-% Resistor
+% Capacitor
+% USAGE: \draw[capacitor] (1, 5) -- (8, 5);
+% USAGE: \draw[capacitor, label={$2C$}] (1, 5) -- (5, 5);
 \tikzset{
+	label/.store in=\label,
+	capacitor/.style={
+		label={$C$},
+		draw=none,
+		decorate,
+		decoration={
+			markings,
+			mark=at position 0.5 with {
+				% Connectors
+				\draw[line] (-\pgfdecoratedcompleteddistance,0) -- (-0.25,0);
+				\draw[line] (0.25,0) -- (\pgfdecoratedcompleteddistance,0);
+				% Capacitor
+				\draw[line] (-0.25, 0.5) -- (-0.25, -0.5);
+				\draw[line] (0.25, 0.5) -- (0.25, -0.5);
+				% Label
+				\node[above, transform shape] at (0, 0.5) {\label};
+			}
+		}
+	}
+}
+
+% Inductor
+% USAGE: \draw[inductor] (1, 5) -- (8, 5);
+% USAGE: \draw[inductor, label={$2L$}] (1, 5) -- (5, 5);
+\tikzset{
+	label/.store in=\label,
+	inductor/.style={
+		label={$L$},
+		draw=none,
+		decorate,
+		decoration={
+			markings,
+			mark=at position 0.5 with {
+				% Connectors
+				\draw[line] (-\pgfdecoratedcompleteddistance,0) -- (-1,0);
+				\draw[line] (1,0) -- (\pgfdecoratedcompleteddistance,0);
+				% Inductor
+				\draw[spring] (-1, 0) -- (1, 0);
+				\node[above, transform shape] at (0, 0.35) {\label};
+			}
+		}
+	}
+}
+
+% Resistor
+% USAGE: \draw[resistor] (1, 5) -- (8, 5);
+\tikzset{
+	label/.store in=\label,
 	resistor/.style={
+		label={$R$},
 		draw=none,
 		decorate,
 		decoration={
@@ -11,7 +62,7 @@
 				\draw[line] (0.75,0) -- (\pgfdecoratedcompleteddistance,0);
 				% Resistor
 				\draw[line] (-0.75, 0.35) rectangle (0.75, -0.35);
-				\node[above, transform shape] at (0, 0.35) {$R$};
+				\node[above, transform shape] at (0, 0.35) {\label};
 			}
 		}
 	}
@@ -60,6 +111,7 @@
 }
 
 % Springs or inductors
+% USAGE: \draw[spring] (1, 5) -- (8, 5);
 \tikzset{
 	spring/.style={
 		decorate,
@@ -75,7 +127,8 @@
 	}
 }
 
-% A point for electrical terminals (radius = inner sep + line width / 2)
+% A point for electrical terminals 
+% (radius = inner sep + line width / 2)
 % USAGE: \node[terminal, xshift=-2.5pt] at (1, 1) {};
 \tikzset{
 	terminal/.style={
@@ -103,6 +156,23 @@
 		circle,
 		fill=black,
 		inner sep=1.5pt
+	}
+}
+
+% Photon line
+% USAGE: \draw[photon] (4, 2) -- (5.5, 2);
+\tikzset{
+	photon/.style={
+		line width=1.5pt,
+		-{Stealth[length=4mm, width=3mm]},
+		decorate,
+		decoration={
+			snake,
+			amplitude=0.75mm,
+			segment length=4mm,
+			pre length=0mm,
+			post length=2.75mm
+		}
 	}
 }
 
@@ -151,13 +221,59 @@
 
 
 
+%%% MINIPAGE CALCULATIONS %%%
+%%% Step 1: Measure the diagram
+
+%\newsavebox{\tikzmeasurebox}
+%\sbox{\tikzmeasurebox}{
+%	\begin{tikzpicture}[xscale=0.9, yscale=0.9]
+%		... some diagram ...
+%	\end{tikzpicture}
+%}
+%
+%Width: \the\wd\tikzmeasurebox
+%\\
+%Height: \the\ht\tikzmeasurebox
+%\\
+%Depth: \the\dp\tikzmeasurebox
+%\\
+%Page: \the\textwidth
+%\\
+
+%%% Step 2: Diagram template
+
+%\begin{minipage}[t][HEIGHT]{WIDTH / PAGE \textwidth}
+%	\vspace{0pt}
+%	\centering
+%	\begin{tikzpicture}[xscale=0.9, yscale=0.9]
+%		... some diagram ...
+%	\end{tikzpicture}
+%\end{minipage}
+
+%%% Step 3: Text template
+
+%\begin{minipage}[t][HEIGHT + 1pt]{\textwidth}
+%	\vspace{0pt}
+%	\input{figures_tex/5.2.1_resonance_1}
+%	\begin{minipage}[t][HEIGHT]{0.99 - WIDTH / PAGE \textwidth}
+%		\vspace{0pt}
+%		... some text ...
+%	\end{minipage}
+%\end{minipage}
+
+
+
 %%% EXAMPLE HATCHING FOR SURFACES %%%
+%%% WALL HATCHING (e.g. L1-17)
+%\foreach \x in {1, 1.25, ..., 6}
+%\draw[line] (\x, 12) -- ++(0.25,0.25);
+%
+%%% REGION HATCHING (e.g. L2-21)
 %\begin{scope}
-%	\clip (350,100) rectangle (425,275);
+%	\clip (1, 1) rectangle (5, 1.5);
 %	
-%	\foreach \x in {175,183,...,425} {
-%		\draw[line width=0.75pt]
-%		(\x,100) -- ++(175,+175);
+%	\foreach \x in {1.5, 2,...,5} {
+%		\draw[line] (\x, 1) -- ++(2, 2);
 %	}
 %\end{scope}
 
