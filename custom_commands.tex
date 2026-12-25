@@ -18,4 +18,53 @@
 
 % This forces LaTeX to reserve vertical space as if every line had a fraction - use in \begin{aligned} .. \end{aligned}
 \newcommand{\rowstrut}{\vphantom{\dfrac{1}{2}}}
+
+% Boolean Switch for Marking Schemes
+\newcommand{\scoremark}[1]{%
+	\ifshowmarks
+	\text{
+	\textcolor{blue}{#1}%
+	}
+	\fi
+}
+
+% Custom Box
+\newtcolorbox{custombox}[1][]{
+	colframe=black, 
+	colback=white, 
+	left=0pt, 
+	right=0pt, 
+	top=0pt, 
+	bottom=0pt,
+	sharp corners, 
+	#1}
+	
+
+\newtcbox{\shellcommand}{
+	on line,
+	colframe=black,
+	colback=white,
+	sharp corners,
+	boxrule=0.7pt,
+	boxsep=0pt,
+	left=6pt,
+	right=6pt,
+	top=3pt,
+	bottom=3pt,
+	fontupper=\ttfamily\bfseries
+}
+
+% Counter for table items
+\newcounter{tableitem}
+
+\newcommand{\TableItem}{%
+	\stepcounter{tableitem}%
+	\ifnum\value{tableitem}<100 0\fi%
+	\ifnum\value{tableitem}<10 0\fi%
+	\arabic{tableitem}%
+}
+
+% Trigonometry
+\newcommand{\tg}{\operatorname{tg}}
+\newcommand{\arctg}{\operatorname{arctg}}
 %%%% Custom Commands %%%%

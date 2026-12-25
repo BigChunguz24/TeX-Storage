@@ -190,17 +190,17 @@
 %	\begin{tikzpicture}
 %		
 %		% Grid
-%		\draw[help lines, step=1] (-2,-2) grid (12,12);
+%		\draw[help lines, step=1] (0,0) grid (15,15);
 %		
 %		% Axes
-%		\draw[->, line width=1] (-2,0) -- (12.5,0) node[right] {$x$};
-%		\draw[->, line width=1] (0,-2) -- (0,12.5) node[above] {$y$};
+%		\draw[->, line width=1] (0,0) -- (15.5,0) node[right] {$x$};
+%		\draw[->, line width=1] (0,0) -- (0,15.5) node[above] {$y$};
 %		
 %		% Axis labels
-%		\foreach \x in {-2,-1,1,2,...,12}
+%		\foreach \x in {0,1,2,...,15}
 %		\node[below] at (\x,0) {\small $\x$};
 %		
-%		\foreach \y in {-2,-1,1,2,...,12}
+%		\foreach \y in {0,1,2,...,15}
 %		\node[left] at (0,\y) {\small $\y$};
 %		
 %		% Your drawing
