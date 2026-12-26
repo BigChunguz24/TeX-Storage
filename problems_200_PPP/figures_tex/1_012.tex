@@ -1,0 +1,44 @@
+\begin{center}
+	\scalebox{1.2}{
+		\begin{tikzpicture}
+			% Triangle Coordinates
+			\coordinate (A) at (1, 1);
+			\coordinate (B) at (5, 1);
+			\coordinate (C) at (3, {1 + sqrt(4 * 4 - 2 * 2)});
+			\coordinate (M) at (3, {1 + sqrt(4 * 4 - 2 * 2) / 3});
+			
+			\node[point] at (A) {};
+			\node[point] at (B) {};
+			\node[point] at (C) {};
+			\node[point] at (M) {};
+			
+			\node[below left] at (A) {$A$};
+			\node[below right] at (B) {$B$};
+			\node[above] at (C) {$C$};
+			
+			% Triangle sides
+			\draw[line] (A) -- (B);
+			\draw[line] (B) -- (C);
+			\draw[line] (C) -- (A);
+			
+			% Spirals
+			\begin{scope}[shift={(M)}]
+				\foreach \ang in {210,330,90}{
+					\draw[line]
+					plot[domain=0:240,samples=600,variable=\x]
+					({\ang+\x}:{4/sqrt(3)*exp(-sqrt(3)*rad(\x))});
+				}
+			\end{scope}
+			
+			% Velocities
+			\draw[line, -{Stealth}] (A) -- ($(A)!0.5!(B)$)
+			node[below] {$\vv{v}_A$};
+			
+			\draw[line, -{Stealth}] (B) -- ($(B)!0.5!(C)$)
+			node[above right, yshift=-5pt] {$\vv{v}_B$};
+			
+			\draw[line, -{Stealth}] (C) -- ($(C)!0.5!(A)$)
+			node[above left,xshift=2.5pt] {$\vv{v}_C$};
+		\end{tikzpicture}
+	}
+\end{center}
