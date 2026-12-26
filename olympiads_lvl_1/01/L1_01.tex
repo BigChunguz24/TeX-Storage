@@ -1,0 +1,132 @@
+\documentclass[a4paper]{article}
+
+\input{../../packages}
+\input{../../custom_commands}
+\input{../../tikz_commands}
+
+\usepackage[english]{babel}
+
+\usepackage[
+left=2.5cm,
+right=2.5cm,
+top=3cm,
+bottom=2.5cm
+]{geometry}
+
+\setlength{\droptitle}{-7em}
+\title{\Huge Physics Olympiad L1-01}
+\author{BigChunguz24 - Last Edit 26/12/2026}
+\date{}
+
+\begin{document}
+	\maketitle
+	
+	\vspace{-1.25em}
+	\Problem
+	% Irodov 1.12 / 
+	% 200 Puzzling Problems P1 / 
+	% Jaan Kalda Kinematics 15 /
+	% Gnädig, Honyek & Vigh, 333+ furfangos feladat fizikából (2017), F4 /
+	% Baldin & Savchenko, Кинематика (2005), 1.4.27(b)
+	\textbf{\underline{Converging Points}}
+	\vspace{0.25em}
+	\\
+	Three points are initially located at the vertices of an equilateral triangle of side $a = 60\,\mathrm{cm}$. They all start moving simultaneously with constant speed $v = 5\,\mathrm{cm/min}$, the first point continually heading towards the second, the second towards the third, and the third towards the first. Determine:
+	\begin{description}[leftmargin=!, labelwidth=\widthof{$\bullet$}]
+		\item[$\bullet$] After what time $\tau$ do the three points meet? What distance $s$ does each point travel during this time?
+		
+		\item[$\bullet$] What are the angular velocity $\omega(t)$ about the meeting point and the acceleration $\vv{a}$ of each point?
+		
+		\item[$\bullet$] How does the radius of curvature $\rho$ of each trajectory depend on the distance $r$ from the meeting point?
+		
+		\item[$\bullet$] How many revolutions $N$ does each point complete about the meeting point before reaching it?
+		
+		\item[$\bullet$] What is the polar equation $r(\varphi)$ of each trajectory?
+	\end{description}
+	
+	\Problem 
+	% Irodov 1.33
+	\textbf{\underline{Firing Shells}}
+	\vspace{0.25em}
+	\\
+	A cannon fires two shells in succession with the same initial speed $v_0 = 250\,\mathrm{m/s}$, in the same vertical plane and in the same horizontal direction. The first shell is fired at an angle $\varphi_1 = 60^{\circ}$ and the second at an angle $\varphi_2 = 45^{\circ}$ to the horizontal. Neglect air resistance and assume that the ground is horizontal.
+	\begin{description}[leftmargin=!, labelwidth=\widthof{$\bullet$}]
+		\item[$\bullet$] Find the time interval $\Delta t$ between the firings such that the shells collide;
+	\end{description}
+	A positive value of $\Delta t$ does not in general guarantee that the shells collide above ground. For arbitrary angles $0 < \varphi_2 < \varphi_1 < 90^{\circ}$ determine:
+	\begin{description}[leftmargin=!, labelwidth=\widthof{$\bullet$}]
+		\item[$\bullet$] the necessary and sufficient condition for a collision to occur above the ground;
+		
+		\item[$\bullet$] the angle which the line joining the cannon and the point of collision makes with the horizontal;
+	\end{description}
+
+	\Problem
+	% Irodov 1.34
+	\textbf{\underline{Hot Air Balloon}}
+	\vspace{0.25em}
+	\\
+	A balloon starts rising from $y=0$ with a constant vertical velocity $v_0$. Due to the wind, it acquires a horizontal velocity component $v_x = ay$, where $a$ is a positive constant and $y$ is the height of ascent.
+	\begin{description}[leftmargin=!, labelwidth=\widthof{$\bullet$}]
+		\item[$\bullet$] Determine the horizontal drift $x(y)$ of the balloon and establish the shape of its trajectory;
+		
+		\item[$\bullet$] Determine the total, tangential and normal accelerations of the balloon as functions of its height;
+		
+		\item[$\bullet$] Assume that an observer stands at the point from which the balloon was launched. Determine the maximum angle $\varphi_{m}$ between the instantaneous velocity of the balloon and the observer's line of sight. At what height $y_m$ is this angle attained?
+	\end{description}
+	
+	\Problem
+	% Irodov 3.7
+	\textbf{\underline{A Square of Charges}}
+	\vspace{0.25em}
+	\\
+	Point charges $q$ and $-q$ are located at the vertices of a square with diagonals $2l$ as shown in the figure. Let point $P$ be located symmetrically with respect to the vertices of the square at a distance $x$ from its centre.
+	\begin{description}[leftmargin=!, labelwidth=\widthof{$\bullet$}]
+		\item[$\bullet$] Find the magnitude of the electric field strength $E_P$ at the point $P$;
+		
+		\item[$\bullet$] Assume that the distance $x$ is now fixed, whereas the dimensions of the square may vary, its centre remaining stationary. Determine the side length of the square for which $E_P$ is maximum;
+	\end{description}
+	
+	\input{figures_tex/p3_square}
+	
+	\Problem
+	% Irodov 3.8
+	\textbf{\underline{A Charged Arc}}
+	\vspace{0.25em}
+	\\
+	A thin insulating half-ring of radius $R$ carries
+	a uniformly distributed positive charge $q$.
+	
+	\begin{description}[leftmargin=!, labelwidth=\widthof{$\bullet$}]
+		\item[$\bullet$] Find the magnitude and direction of the electric field strength at the centre of curvature of the half-ring;
+		
+		\item[$\bullet$] Generalize this result to the case of a circular arc subtending an arbitrary angle $2\alpha$ with $0<\alpha\leq\pi$;
+		
+		\item[$\bullet$] A thin, flexible, uniformly charged insulating wire of length $L$ and total charge $q$ is bent into a circular arc without stretching or overlapping itself. Determine the angle subtended by the arc at its centre of curvature for which the electric field strength at this point is maximum. Obtain a numerical estimate;
+	\end{description}
+	
+	\Problem
+	% Irodov 3.374
+	\textbf{\underline{Charged Particle Motion}}
+	\vspace{0.25em}
+	\\
+	A particle with specific charge $q/m$ moves rectilinearly due to an electric field $E = E_0 - ax$, where $a$ is a positive constant and $x$ is the distance from the point the particle was initially at rest. Find:
+	\begin{description}
+		\item[$\bullet$] the distance covered by the particle until the moment it came to a standstill;
+		\item[$\bullet$] the acceleration of the particle at that moment.
+	\end{description}
+	
+	\input{../../appendix_formulae}
+%	\input{L1_01_sol_1}
+%	\input{L1_01_sol_2}
+%	\input{L1_01_sol_3}
+%	\input{L1_01_sol_4}
+%	\input{L1_01_sol_5}
+%	\input{L1_01_sol_6}
+
+	% Irodov 1.12 / 200 Puzzling Problems P1 / Jaan Kalda Kinematics 15 / Gnädig, Honyek & Vigh, 333+ furfangos feladat fizikából (2017), F4 / Baldin & Savchenko, Кинематика (2005), 1.4.27(b)
+	% Irodov 1.33
+	% Irodov 1.34
+	% Irodov 3.7
+	% Irodov 3.8
+	% Irodov 3.374
+\end{document}
