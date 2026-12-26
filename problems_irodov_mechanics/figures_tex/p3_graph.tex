@@ -1,0 +1,24 @@
+\begin{center}
+	\begin{tikzpicture}[scale=0.625]
+			% Grid
+			\draw[help lines, step=1] (0,0) grid (10,10);
+			
+			% Axes
+			\draw[line, -{Stealth}] (0,0) -- (10,0) 
+			node[above right] {$t [s]$};
+			\draw[line, -{Stealth}] (0,0) -- (0,10) 
+			node[above right] {$s [m]$};
+			
+			% Axis labels
+			\foreach \x in {0,1,2,...,10}
+			\node[below] at (\x,0) {\small $\x$};
+			
+			\foreach \y in {0,1,2,...,10}
+			\node[left] at (0,\y) {\small $\y$};
+			
+			% Your drawing
+			\draw[line, domain=0:3] plot (\x, 0.22 * \x * \x);
+			\draw[line] (3, 2) -- (7, 8);
+			\draw[line, domain=7:10] plot (\x, {10-0.22 * (\x - 10) * (\x - 10)});
+		\end{tikzpicture}
+\end{center}

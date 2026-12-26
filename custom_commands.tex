@@ -1,6 +1,15 @@
 %%%% Custom Commands %%%%
 
+% Math Commands
 \DeclareMathOperator{\Div}{div}
+\newcommand{\tg}{\operatorname{tg}}
+\newcommand{\arctg}{\operatorname{arctg}}
+
+
+% This forces LaTeX to reserve vertical space as if every line had a fraction
+% Use in \begin{aligned} .. \end{aligned}
+\newcommand{\rowstrut}{\vphantom{\dfrac{1}{2}}}
+
 
 % Define a problem counter that resets with the section
 \newcounter{problem}[section]
@@ -12,23 +21,12 @@
 \newcommand{\Problem}{\refstepcounter{problem}\fbox{\textbf{Problem \theproblem:}} }
 \newcommand{\ProblemBG}{\refstepcounter{problem}\fbox{\textbf{Задача \theproblem:}} }
 
-% Solution Definition
+% Solution Definition - BG and ENG versions
 \newcommand{\Solution}[1]{\textbf{Solution\ifthenelse{\equal{#1}{}}{}{ #1}:}}
 \newcommand{\SolutionBG}[1]{\textbf{Решение\ifthenelse{\equal{#1}{}}{}{ #1}:}}
 
-% This forces LaTeX to reserve vertical space as if every line had a fraction - use in \begin{aligned} .. \end{aligned}
-\newcommand{\rowstrut}{\vphantom{\dfrac{1}{2}}}
 
-% Boolean Switch for Marking Schemes
-\newcommand{\scoremark}[1]{%
-	\ifshowmarks
-	\text{
-	\textcolor{blue}{#1}%
-	}
-	\fi
-}
-
-% Custom Box
+% Custom Box for Laws
 \newtcolorbox{custombox}[1][]{
 	colframe=black, 
 	colback=white, 
@@ -39,7 +37,7 @@
 	sharp corners, 
 	#1}
 	
-
+% Custom Box for Shell Commands
 \newtcbox{\shellcommand}{
 	on line,
 	colframe=black,
@@ -54,6 +52,7 @@
 	fontupper=\ttfamily\bfseries
 }
 
+
 % Counter for table items
 \newcounter{tableitem}
 
@@ -64,7 +63,44 @@
 	\arabic{tableitem}%
 }
 
-% Trigonometry
-\newcommand{\tg}{\operatorname{tg}}
-\newcommand{\arctg}{\operatorname{arctg}}
+% Counter for ``Problems Included''
+\newcounter{itemcount}
+
+\renewcommand{\theitemcount}{
+	\ifnum\value{itemcount}<100 0\fi
+	\ifnum\value{itemcount}<10 0\fi
+	\arabic{itemcount}
+}
+
+\newcommand{\nextitem}{
+	\stepcounter{itemcount}%
+	\text{Problem}\theitemcount
+}
+
+
+% Boolean Switch for Marking Schemes
+\newcommand{\scoremark}[1]{%
+	\ifshowmarks
+	\text{
+		\textcolor{blue}{#1}%
+	}
+	\fi
+}
+
+% Boolean Switch for Added Problems to Problem Book
+\newcommand{\added}{%
+	\ifadded
+	\text{
+		\textcolor{blue}{\textbf{\underline{(Added in Problem Book)}}}
+	}
+	\fi
+}
+
+\newcommand{\inolympiad}[2]{%
+	\ifinolympiad
+	\text{
+		\textcolor{blue}{\textbf{\underline{(Added in L{#1}-{#2})}}}
+	}
+	\fi
+}
 %%%% Custom Commands %%%%

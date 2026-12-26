@@ -1,0 +1,63 @@
+\documentclass[a4paper]{article}
+
+\input{../packages}
+\input{../custom_commands}
+\input{../tikz_commands}
+
+\usepackage[english]{babel}
+
+\usepackage[
+left=2.5cm,
+right=2.5cm,
+top=3cm,
+bottom=2.5cm
+]{geometry}
+
+\setlength{\droptitle}{-7em}
+\title{\Huge 200 Puzzling Physics Problems}
+\author{BigChunguz24 - Last Edit 26/12/2026}
+\date{}
+
+
+\begin{document}
+	\newif\ifinolympiad
+	\inolympiadtrue
+	
+	\newif\ifadded
+	\addedtrue
+	
+	\maketitle
+	
+	\vspace{-1.25em}
+	\Problem
+	% Irodov 1.12 / 
+	% 200 Puzzling Problems P1 / 
+	% Jaan Kalda Kinematics 15 /
+	% Gnädig, Honyek & Vigh, 333+ furfangos feladat fizikából (2017), F4 /
+	% Baldin & Savchenko, Кинематика (2005), 1.4.27(b)
+	\textbf{\underline{Converging Points}} \inolympiad{1}{01}
+	\vspace{0.25em}
+	\\
+	Three points are initially located at the vertices of an equilateral triangle of side $a = 60\,\mathrm{cm}$. They all start moving simultaneously with constant speed $v = 5\,\mathrm{cm/min}$, the first point continually heading towards the second, the second towards the third, and the third towards the first. Determine:
+	\begin{description}[leftmargin=!, labelwidth=\widthof{$\bullet$}]
+		\item[$\bullet$] After what time $\tau$ do the three points meet? What distance $s$ does each point travel during this time?
+		
+		\item[$\bullet$] What are the angular velocity $\omega(t)$ about the meeting point and the acceleration $\vv{a}$ of each point?
+		
+		\item[$\bullet$] How does the radius of curvature $\rho$ of each trajectory depend on the distance $r$ from the meeting point?
+		
+		\item[$\bullet$] How many revolutions $N$ does each point complete about the meeting point before reaching it?
+		
+		\item[$\bullet$] What is the polar equation $r(\varphi)$ of each trajectory?
+	\end{description}
+	
+	
+%	\input{../appendix_formulae}
+%	\input{200_PPP_solutions}
+	
+	\newpage
+	\section*{Problems Included}
+	\begin{description}
+		\item[$\bullet$] \nextitem $\rightarrow$ P001 \inolympiad{1}{01}
+	\end{description}
+\end{document}

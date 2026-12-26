@@ -1,0 +1,152 @@
+\documentclass[a4paper]{article}
+
+\input{../packages}
+\input{../custom_commands}
+\input{../tikz_commands}
+
+\usepackage[english]{babel}
+
+\usepackage[
+left=2.5cm,
+right=2.5cm,
+top=3cm,
+bottom=2.5cm
+]{geometry}
+
+\setlength{\droptitle}{-7em}
+\title{\Huge I. E. Irodov - General Problems in Physics}
+\author{BigChunguz24 - Last Edit 26/12/2026}
+\date{}
+
+
+\begin{document}
+	\newif\ifinolympiad
+	\inolympiadtrue
+	
+	\newif\ifadded
+	\addedtrue
+	
+	\maketitle
+	
+	\vspace{-1.25em}
+	\Problem % I. E. Irodov Problem 1.1
+	\textbf{\underline{Kinematics \#1}}
+	\vspace{0.25em}
+	\\
+	A motorboat going downstream overcame a raft at a point $A$. Some $\tau = 60\,\mathrm{min}$ later it turned back and after some more time it passed the raft at a distance $l = 6\,\mathrm{km}$ from the point $A$. Find the flow velocity assuming the duty of the engine to be constant.
+	
+	\Problem % I. E. Irodov Problem 1.2: Adapted
+	\textbf{\underline{Kinematics \#2}}
+	\vspace{0.25em}
+	\\
+	Let there be a circle with equation $x^2 + y^2 = R^2$ in an $xy$ coordinate system. A point particle moves along the circle, covering some distance. Its motion is as follows:
+	\begin{description}[leftmargin=!, labelwidth=\widthof{$\rightarrow$}]
+		\item[$\rightarrow$] starting from $(0, -R)$, the particle covers half of the path at a speed of constant magnitude $v_0$;
+		\item[$\rightarrow$] for half of the remaining time, it moves at a speed of constant magnitude $v_1$;
+		\item[$\rightarrow$] for the rest of the motion, the speed is constant in magnitude and equal to $v_2$;
+	\end{description} 
+	Assuming that only $v_0, v_1, v_2, R$ are given, find:
+	\begin{description}[leftmargin=!, labelwidth=\widthof{$\bullet$}]
+		\item[$\bullet$] the average speed $\langle v \rangle$ for the whole motion as a function of the total angle of rotation $\varphi$;
+		\item[$\bullet$] the average velocity vector $\langle \vv{v} \rangle$ for the whole motion as a function of the total angle of rotation $\varphi$;
+		\item[$\bullet$] the average acceleration $\langle a \rangle$ for the whole motion as a function of the total angle of rotation $\varphi$;
+		\item[$\bullet$] the average acceleration vector $\langle \vv{a} \rangle$ for the whole motion as a function of the total angle of rotation $\varphi$;
+	\end{description}
+	During the motion, a sufficiently large number of photographs are taken at arbitrary small intervals of time, and in each photograph the angle $\gamma$ rotated through up to that moment is measured. The distribution may be assumed continuous. Find:
+	\begin{description}[leftmargin=!, labelwidth=\widthof{$\bullet$}]
+		\item[$\bullet$] the average rotated angle $\langle \gamma \rangle$ over all photographs taken;
+		\item[$\bullet$] the average angular velocity $\langle \omega \rangle$ over all photographs taken;
+	\end{description}
+	
+	\Problem % I. E. Irodov Problem 1.4
+	\textbf{\underline{Kinematics \#3}}
+	\vspace{0.25em}
+	\\
+	A point particle moves rectilinearly in one direction as shown. Using the plot, find:
+	\begin{description}[leftmargin=!, labelwidth=\widthof{$\bullet$}]
+		\item[$\bullet$] the average velocity of the particle during the time of motion;
+		\item[$\bullet$] the maximum velocity of the particle during the duration of motion;
+		\item[$\bullet$] the moment in time $t_0$ at which the instantaneous velocity is equal to the mean velocity averaged over the first $t_0$ seconds of the motion;
+	\end{description}
+	\input{figures_tex/p3_graph}
+	
+	\Problem % I. E. Irodov Problem 1.5: Adapted
+	\textbf{\underline{Kinematics \#4}}
+	\vspace{0.25em}
+	\\
+	Two point particles, labeled $1$ and $2$, have radius-vectors $\vv{r}_1$ and $\vv{r}_2$ at the initial moment $t=0$. For each of the following cases find a condition that guarantees that the particles will collide:
+	\begin{description}[leftmargin=!, labelwidth=\widthof{$\bullet$}]
+		\item[$\bullet$ Case 1:] both particles move with constant velocities $\vv{v}_1$ and $\vv{v}_2$;
+		\item[$\bullet$ Case 2:] both particles move with constant accelerations $\vv{a}_1$ and $\vv{a}_2$ and initial velocities $\vv{v}_1$ and $\vv{v}_2$;
+	\end{description}
+	
+	\Problem
+	% Irodov 1.12 / 
+	% 200 Puzzling Problems P1 / 
+	% Jaan Kalda Kinematics 15 /
+	% Gnädig, Honyek & Vigh, 333+ furfangos feladat fizikából (2017), F4 /
+	% Baldin & Savchenko, Кинематика (2005), 1.4.27(b)
+	\textbf{\underline{Converging Points}} \inolympiad{1}{01}
+	\vspace{0.25em}
+	\\
+	Three points are initially located at the vertices of an equilateral triangle of side $a = 60\,\mathrm{cm}$. They all start moving simultaneously with constant speed $v = 5\,\mathrm{cm/min}$, the first point continually heading towards the second, the second towards the third, and the third towards the first. Determine:
+	\begin{description}[leftmargin=!, labelwidth=\widthof{$\bullet$}]
+		\item[$\bullet$] After what time $\tau$ do the three points meet? What distance $s$ does each point travel during this time?
+		
+		\item[$\bullet$] What are the angular velocity $\omega(t)$ about the meeting point and the acceleration $\vv{a}$ of each point?
+		
+		\item[$\bullet$] How does the radius of curvature $\rho$ of each trajectory depend on the distance $r$ from the meeting point?
+		
+		\item[$\bullet$] How many revolutions $N$ does each point complete about the meeting point before reaching it?
+		
+		\item[$\bullet$] What is the polar equation $r(\varphi)$ of each trajectory?
+	\end{description}
+	
+	\Problem 
+	% Irodov 1.33
+	\textbf{\underline{Firing Shells}} \inolympiad{1}{01}
+	\vspace{0.25em}
+	\\
+	A cannon fires two shells in succession with the same initial speed $v_0 = 250\,\mathrm{m/s}$, in the same vertical plane and in the same horizontal direction. The first shell is fired at an angle $\varphi_1 = 60^{\circ}$ and the second at an angle $\varphi_2 = 45^{\circ}$ to the horizontal. Neglect air resistance and assume that the ground is horizontal.
+	\begin{description}[leftmargin=!, labelwidth=\widthof{$\bullet$}]
+		\item[$\bullet$] Find the time interval $\Delta t$ between the firings such that the shells collide;
+	\end{description}
+	A positive value of $\Delta t$ does not in general guarantee that the shells collide above ground. For arbitrary angles $0 < \varphi_2 < \varphi_1 < 90^{\circ}$ determine:
+	\begin{description}[leftmargin=!, labelwidth=\widthof{$\bullet$}]
+		\item[$\bullet$] the necessary and sufficient condition for a collision to occur above the ground;
+		
+		\item[$\bullet$] the angle which the line joining the cannon and the point of collision makes with the horizontal;
+	\end{description}
+	
+	\Problem
+	% Irodov 1.34
+	\textbf{\underline{Hot Air Balloon}} \inolympiad{1}{01}
+	\vspace{0.25em}
+	\\
+	A balloon starts rising from $y=0$ with a constant vertical velocity $v_0$. Due to the wind, it acquires a horizontal velocity component $v_x = ay$, where $a$ is a positive constant and $y$ is the height of ascent.
+	\begin{description}[leftmargin=!, labelwidth=\widthof{$\bullet$}]
+		\item[$\bullet$] Determine the horizontal drift $x(y)$ of the balloon and establish the shape of its trajectory;
+		
+		\item[$\bullet$] Determine the total, tangential and normal accelerations of the balloon as functions of its height;
+		
+		\item[$\bullet$] Assume that an observer stands at the point from which the balloon was launched. Determine the maximum angle $\varphi_{m}$ between the instantaneous velocity of the balloon and the observer's line of sight. At what height $y_m$ is this angle attained?
+	\end{description}
+	
+%	\input{../appendix_formulae}
+%	\input{irodov_mechanics_solutions}
+	
+	\newpage
+	\section*{Problems Included}
+	\begin{description}
+		\item[$\bullet$] \nextitem $\rightarrow$ 1.001
+		\item[$\bullet$] \nextitem $\rightarrow$ 1.002
+		\item[$\bullet$] \nextitem $\rightarrow$ 1.004
+		\item[$\bullet$] \nextitem $\rightarrow$ 1.005
+		\item[$\bullet$] \nextitem $\rightarrow$ 1.012 \inolympiad{1}{01}
+		\item[$\bullet$] \nextitem $\rightarrow$ 1.033 \inolympiad{1}{01}
+		\item[$\bullet$] \nextitem $\rightarrow$ 1.034 \inolympiad{1}{01}
+		\item[$\bullet$] TODO: Problem 3.7 in L1\_01.pdf
+		\item[$\bullet$] TODO: Problem 3.8 in L1\_01.pdf
+		\item[$\bullet$] TODO: Problem 3.374 in L1\_01.pdf
+	\end{description}
+\end{document}
